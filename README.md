@@ -41,7 +41,7 @@ Currently, I'm focusing on Python programming and exploring web scraping using S
 
 ## 🔍 Current Work
 
-### AmbitionBox Web Scraping – In Progress
+### AmbitionBox Web Scraping – Completed
 
 Currently exploring web scraping techniques using:
 
@@ -55,8 +55,6 @@ Currently exploring web scraping techniques using:
 - Identifying CSS selectors and XPath.
 - Extracting useful information from web pages.
 - Handling scraped information using Python.
-
-*This work is currently in progress.*
 
 ## 🎯 Career Goals
 
